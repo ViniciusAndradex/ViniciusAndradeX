@@ -33,7 +33,7 @@ Throughout my career, I have worked with Python, Java, Go, and Rust in productio
 ## Selected Projects
 
 ### Panda Sensei
-Architectural design and development of a personal financial management application, exploring data synchronization, consistency, idempotency, and conflict resolution.
+An offline-first personal finance management platform with AI-powered financial guidance, focused on privacy, data ownership, and informed financial decisions. Currently under development.
 
 ### RustDesk — Remote Access Management
 Development of a Rust-based API for remote access management and integration of client-server communication using gRPC.
