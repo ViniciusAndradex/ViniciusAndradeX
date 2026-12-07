@@ -1,32 +1,60 @@
-### Olá, sou o Vinicius Andrade 👋
+# Hi, I'm Vinicius Andrade
 
-Sou Desenvolvedor Backend Jr. e graduando no último semestre de Ciência da Computação no IFCE. 
+Software Engineer | Backend Developer | B.Sc. in Computer Science
 
-Tenho experiência de mercado com o ciclo completo de desenvolvimento de APIs REST, microsserviços e integração de sistemas ERP, além de monitoramento de infraestrutura. Já atuei em ambientes de produção utilizando **Python**, **Rust**, **Go** e **Java**, trabalhando desde o levantamento de requisitos até a implementação, testes e deploy.
+## About Me
 
----
+I'm a Software Developer with a Bachelor's degree in Computer Science from the Federal Institute of Ceará (IFCE), focused on backend development, software engineering, and system architecture.
 
-### 💻 Principais Tecnologias & Competências
+I have professional experience developing and maintaining REST APIs, integrating ERP systems, working with relational and non-relational databases, automated testing, and application observability.
 
-* **Linguagens:** Python, Rust, Go, Java
-* **Frameworks & APIs:** FastAPI, Flask, Spring Boot (Java), Actix (Rust)
-* **Bancos de Dados:** PostgreSQL, MongoDB, MariaDB, Neo4j
-* **Infraestrutura, DevOps & Comunicação:** Docker, Grafana, gRPC, Git, CI/CD
-* **Metodologias & Práticas:** Arquitetura de Microsserviços, Testes Automatizados, Metodologias Ágeis (Scrum)
-**Em aprimoramento:** Kubernetes, AWS, Flutter
+Throughout my career, I have worked with Python, Java, Go, and Rust in production environments, contributing to different stages of the software development lifecycle.
 
----
+## Technical Skills
 
-### 🚀 Projetos em Destaque
+**Programming Languages**
+- Python, Java, Go, Rust
 
-* **RustDesk - Gestão de Acesso Remoto:** API desenvolvida em Rust (Actix) para controle e gerenciamento de acessos remotos seguros, integrando comunicação via gRPC.
-* **Homero - Plataforma de Educação Adaptativa:** Ajuste da lógica de recomendação de cursos utilizando Java, Spring Boot e grafos com Neo4j.
-* **IOSI Talk - Processamento em Tempo Real:** Implementação de recursos de visão computacional em Go (GoCV) para detecção e monitoramento em tempo real.
+**Frameworks**
+- FastAPI, Flask, Spring Boot, Actix
 
----
+**Software Engineering**
+- REST APIs, Microservices, gRPC, Systems Integration, Software Architecture
 
-### 📫 Como me encontrar
+**Databases**
+- PostgreSQL, MariaDB, MongoDB, Neo4j
 
-* 💼 [LinkedIn](https://www.linkedin.com/in/vinicius-andrade-desenvolvedor)
-* ✉️ [E-mail](mailto:viniciusandradeprog@gmail.com).
-* 📸 [Instagram](https://www.instagram.com/vinicius_andradem0/)
+**Infrastructure and Observability**
+- Docker, Microsoft Azure, Grafana, Git
+
+**Software Quality**
+- Automated Testing, Integration Testing, End-to-End Testing
+
+## Selected Projects
+
+### Panda Sensei
+Architectural design and development of a personal financial management application, exploring data synchronization, consistency, idempotency, and conflict resolution.
+
+### RustDesk — Remote Access Management
+Development of a Rust-based API for remote access management and integration of client-server communication using gRPC.
+
+### Homero — Adaptive Learning Platform
+Development and improvement of course recommendation logic using Java, Spring Boot, and graph databases.
+
+### IOSI Talk — Real-Time Computer Vision
+Implementation of computer vision features using Go and GoCV for real-time facial detection during online classes.
+
+### ALON — Student Management System
+Development of REST APIs using Python, Flask, and PostgreSQL for academic resource management.
+
+## Currently Learning
+
+- Cloud Computing and AWS
+- Kubernetes
+- CI/CD
+- Artificial Intelligence
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/vinicius-andrade-desenvolvedor/)
+- Email: viniciusandradeprog@gmail.com
